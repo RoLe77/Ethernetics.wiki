@@ -4,6 +4,8 @@ Some test links:
 
 # overview of meetings and links to reports
 
+[WEEK 21 founders' weekly](https://docs.google.com/document/d/1uJUK88MprKQfJQL55ZLZLTgpNLFLv_PPg_pGW7QYk1I/edit?usp=sharing)
+
 [WEEK 20 founders' weekly](https://drive.google.com/open?id=1IGMnjdfHjma423SySzWtfabAwoADfQ9hWIM78pvzg3E)
 
 [WEEK 19 founders' weekly](https://docs.google.com/document/d/1DnXUfOMkYfcC5Top00M8gKRH0POc-x-kk9HarP9BWGs/edit?usp=sharing)
