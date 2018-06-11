@@ -1,4 +1,6 @@
-# overview of meetings and links to reports
+# Meeting Reports
+
+## Weekly Meetings
 
 [WEEK 24 founders' weekly](https://drive.google.com/open?id=1MyKLg1azhJ-8iHWg9OaRKtyuaxTTa6VzEdevh86L3DU)
 
